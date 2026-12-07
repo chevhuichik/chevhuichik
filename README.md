@@ -1,42 +1,58 @@
-<p align="center">
-  <img src="./header.svg" width="100%" alt="chevhuichik — mods · bots · automation" />
-</p>
+<div align="center">
 
-<table align="center">
+# chevhuichik
+
+Game mods, bots and automation tools.
+
+[![Discord](https://img.shields.io/badge/Discord-server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/XB27nrbFeJ)
+[![Steam](https://img.shields.io/badge/Steam-profile-1B2838?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/47438816468795643/)
+
+</div>
+
+---
+
+## About
+
+I write mods and tools that run inside other software: games, chat platforms and media pipelines.
+
+<table>
 <tr>
-<td width="62%" valign="top">
-
-<h3>✦ about</h3>
-<p>I build things that live inside other things — games, chats and pipelines.</p>
-<ul>
-<li><b>Game mods</b> — gameplay systems and UI for Minecraft and Project Zomboid</li>
-<li><b>Bots</b> — Discord and Telegram bots, with admin panels to run them</li>
-<li><b>Automation &amp; AI</b> — local LLMs, voice‑over and video pipelines, scripts that do the boring part</li>
-</ul>
+<td width="33%" valign="top">
+<h3>Game mods</h3>
+Gameplay systems and interfaces for MISERY, Project Zomboid and Minecraft.
 </td>
-<td width="38%" align="center" valign="middle">
-  <img src="https://media1.tenor.com/m/1cMgpg8N4GwAAAAd/yuno.gif" width="200" alt="" />
+<td width="33%" valign="top">
+<h3>Bots</h3>
+Discord and Telegram bots, with web panels to manage them.
+</td>
+<td width="33%" valign="top">
+<h3>Automation</h3>
+Local LLMs, voice-over and video pipelines, and scripts for repetitive work.
 </td>
 </tr>
 </table>
 
-<h3 align="center">✦ stack</h3>
+## Projects
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-6B55E0?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-1B1640?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
-  <br/>
-  <img src="https://img.shields.io/badge/discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-  <img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-1B1640?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Ollama-1B1640?style=for-the-badge&logo=ollama&logoColor=white" />
-  <img src="https://img.shields.io/badge/FFmpeg-1B1640?style=for-the-badge&logo=ffmpeg&logoColor=5CB85C" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-</p>
+| Project | Description |
+|---|---|
+| [MiseryLauncher](https://github.com/chevhuichik/MiseryLauncher) | Mod manager and launcher for MISERY: Lua and pak mods, settings, mod sets, crash diagnostics. Rust. |
+| [TacticalGridInventory](https://github.com/chevhuichik/TacticalGridInventory) | Grid inventory for Project Zomboid B42, Tarkov-style. [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3810674933). |
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/216649417-9acc58df-9186-4132-ad43-819a57babb67.gif" width="150" alt="" />
+## Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Rust-B7410E?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" alt="Lua">
+  <img src="https://img.shields.io/badge/Java-6B55E0?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/discord.js-5865F2?style=flat-square&logo=discord&logoColor=white" alt="discord.js">
+  <img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot API">
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama">
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/UE4SS-0E1128?style=flat-square&logo=unrealengine&logoColor=white" alt="UE4SS">
 </p>
